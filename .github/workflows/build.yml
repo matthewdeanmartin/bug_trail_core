@@ -1,6 +1,6 @@
 name: Build and Test
 
-on: [push]
+on: [push, workflow_dispatch]
 
 permissions:
   contents: read
@@ -44,7 +44,7 @@ jobs:
       url: https://pypi.org/p/bug-trail-core
     permissions:
       id-token: write  # IMPORTANT: this permission is mandatory for trusted publishing
-    # if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags')
+    if: github.event_name == 'workflow_dispatch' # Manual only.
     steps:
     - name: Get packages
       uses: actions/download-artifact@v8.0.2
