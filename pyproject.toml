@@ -67,6 +67,8 @@ dev = [
 ]
 
 [project.urls]
+Documentation = "https://matthewdeanmartin.github.io/bug_trail/docs/"
+Homepage = "https://matthewdeanmartin.github.io/bug_trail/"
 "Bug Tracker" = "https://github.com/matthewdeanmartin/bug_trail_core/issues"
 "Change Log" = "https://github.com/matthewdeanmartin/bug_trail_core/blob/main/CHANGES.md"
 
